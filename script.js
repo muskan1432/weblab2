@@ -134,6 +134,15 @@ function generateCalendar() {
             dateButton.classList.add("selected");
 
         }
+        // Show dot if date has tasks
+
+        const dateKey = getDateKey(thisDate);
+
+        if (tasks[dateKey] && tasks[dateKey].length > 0) {
+
+            dateButton.classList.add("has-tasks");
+
+        }
 
         // Click to select a date
 

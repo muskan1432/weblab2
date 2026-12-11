@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Daily Planner ♡</h1>
+        <p>Plan • Organize • Achieve</p>
+    </header>
+
+
+    <!-- Main Planner Section -->
+    <main class="planner-container">
+
+        <!-- Left: Calendar -->
+        <section class="calendar-section">
+
+            <h2>♡ Calendar</h2>
+
+            <div class="calendar-header">
+                <button id="prevMonth">❮</button>
+                <h3 id="monthYear">Month Year</h3>
+                <button id="nextMonth">❯</button>
+            </div>
+
+            <div class="calendar-weekdays">
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                <span>Sun</span>
+            </div>
+
+            <div id="calendarDays" class="calendar-days">
+                <!-- Calendar dates will be added using JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- Right: Daily Tasks -->
+        <section class="tasks-section">
+
+            <div class="tasks-header">
+                <h2>♡ My Tasks</h2>
+                <p id="selectedDate">Select a date</p>
+            </div>
+
+            <div class="task-card">
+
+                <div class="task-title">
+                    <h3>Today's Plan ✨</h3>
+                    <span id="taskProgress">0 / 0</span>
+                </div>
+
+                <ul id="taskList">
+                    <!-- Tasks will be added using JavaScript -->
+                </ul>
+
+                <form id="taskForm">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Add a new task..."
+                        autocomplete="off"
+                    >
+
+                    <button type="submit">Add</button>
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Bottom: Motivation Section -->
+    <footer class="footer">
+
+        <div class="cat-container">
+            <img src="assets/cat.gif" alt="Cute sleeping cat">
+        </div>
+
+        <div class="quote-box">
+            <p id="dailyQuote">
+                Plan it ahead, remove stress ♡
+            </p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

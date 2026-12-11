@@ -374,3 +374,114 @@ body {
         padding: 10px 2px;
     }
 }
+
+
+/* ===== CUTE DECORATIVE DETAILS ===== */
+
+
+/* Heading decoration */
+
+.header h1 {
+    text-shadow: 2px 3px 5px rgba(173, 112, 112, 0.12);
+}
+
+.header p {
+    margin-top: 5px;
+}
+
+
+/* Calendar decoration */
+
+.calendar-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.calendar-section::after {
+    content: "✿";
+    position: absolute;
+    right: 18px;
+    bottom: 12px;
+    font-size: 35px;
+    color: #f0c5d5;
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+
+/* Task section decoration */
+
+.tasks-section {
+    position: relative;
+}
+
+.tasks-header h2 {
+    letter-spacing: 0.3px;
+}
+
+
+/* Task card soft appearance */
+
+.task-card {
+    transition: transform 0.3s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+}
+
+
+/* Motivational quote decoration */
+
+.quote-box {
+    border: 1px solid #f0cadd;
+    position: relative;
+    overflow: hidden;
+}
+
+.quote-box::before {
+    content: "♡";
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    font-size: 25px;
+    color: #d6a6c5;
+}
+
+.quote-box::after {
+    content: "✧";
+    position: absolute;
+    right: 22px;
+    bottom: 8px;
+    font-size: 25px;
+    color: #d6a6c5;
+}
+
+
+/* Sleeping cat gentle movement */
+
+.cat-container img {
+    animation: catFloat 3s ease-in-out infinite;
+}
+
+@keyframes catFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+
+/* Button hover effects */
+
+#taskForm button:hover {
+    transform: translateY(-2px);
+}
+
+.calendar-header button,
+#taskForm button {
+    transition: all 0.3s ease;
+}
